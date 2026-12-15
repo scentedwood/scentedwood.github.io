@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.data.settings.brand }}</title>
+  <meta name="description" content="{{ page.excerpt_text | default: site.description | strip_html | strip | truncate: 160 }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  {%- assign s = site.data.settings -%}
+  <header class="nav">
+    <a class="logo" href="{{ '/' | relative_url }}"><span class="dot"></span>{{ s.brand }}</a>
+    <nav>
+      <a href="{{ '/#sets' | relative_url }}">Collections</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a class="btn small" href="{{ s.gumroad_url }}" target="_blank" rel="noopener">Shop on Gumroad</a>
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer class="footer">
+    <p>© {{ site.time | date: "%Y" }} {{ s.brand }} · <a href="mailto:{{ s.email }}">{{ s.email }}</a>
+      {% if s.youtube_channel != "" %}· <a href="{{ s.youtube_channel }}">YouTube</a>{% endif %}
+      {% if s.instagram != "" %}· <a href="{{ s.instagram }}">Instagram</a>{% endif %}
+      · <a href="{{ s.gumroad_url }}">Gumroad</a></p>
+  </footer>
+</body>
+</html>

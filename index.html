@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{%- assign s = site.data.settings -%}
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="eyebrow">{{ s.tagline }}</p>
+    <h1>Pastel illustrations<br>for <span class="hl">medical</span> teaching</h1>
+    <p class="lead">{{ s.intro }}</p>
+    <div class="actions">
+      <a class="btn" href="{{ s.gumroad_url }}" target="_blank" rel="noopener">Shop on Gumroad</a>
+      <a class="btn ghost" href="#blog">Read the blog</a>
+    </div>
+    <ul class="facts"><li><b>195</b> illustrations so far</li><li>First collection: <b>Anesthesia</b></li><li><b>EPS · SVG · PNG</b></li></ul>
+  </div>
+  <div class="hero-art">
+    {% if s.hero_image != "" %}<img src="{{ s.hero_image | relative_url }}" alt="Pastel Rori Medical illustrations">
+    {% else %}<div class="art-placeholder"><span></span><span></span><span></span><span></span></div>{% endif %}
+  </div>
+</section>
+
+<section id="blog" class="band">
+  <div class="wrap">
+  <div class="row-head"><h2>Latest from the blog</h2><a href="{{ '/blog/' | relative_url }}">All posts →</a></div>
+  <div class="grid">
+    {% for post in site.posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+  </div>
+</section>
+
+<section id="sets">
+  <div class="wrap">
+    <h2>Collections</h2>
+    <h3 class="coll">Anesthesia · 13 sets</h3>
+    <p class="lead">15 images per set, with Standard and Extended licenses. Every image has a fixed ID you can cite.</p>
+    <div class="grid sets">
+      {% for set in site.data.sets %}
+      <div class="card set">
+        <div class="thumb c{{ forloop.index | modulo: 4 }}">
+          {% if set.cover != "" %}<img src="{{ set.cover | relative_url }}" alt="" loading="lazy">{% else %}<span class="vol">{{ set.vol }}</span>{% endif %}
+        </div>
+        <div class="card-body">
+          <small>{{ set.vol }} · {{ set.image_ids }}</small>
+          <h3>{{ set.title }}</h3>
+          <p>{{ set.subtitle }}</p>
+          {% if set.gumroad_link != "" %}
+            <a class="btn small" href="{{ set.gumroad_link }}" target="_blank" rel="noopener">From ${{ set.price_from }} on Gumroad</a>
+          {% else %}<span class="soon">Coming soon</span>{% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="more">More medical and surgical collections are coming. Follow the blog for new releases.</p>
+  </div>
+</section>
+
+<section id="about" class="band">
+  <div class="wrap about">
+    <div class="about-art">{% if s.about_image != "" %}<img src="{{ s.about_image | relative_url }}" alt="">{% else %}<div class="avatar"></div>{% endif %}</div>
+    <div>
+      <h2>{{ s.about_title }}</h2>
+      <p>{{ s.about }}</p>
+      <p class="note">{{ s.license_note }}</p>
+      <a class="btn" href="{{ s.gumroad_url }}" target="_blank" rel="noopener">Visit the Gumroad shop</a>
+      <a class="btn ghost" href="mailto:{{ s.email }}">Email me</a>
+    </div>
+  </div>
+</section>

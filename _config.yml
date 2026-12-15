@@ -1,0 +1,16 @@
+# Site settings. Most text you will edit lives in _data/settings.yml (edit it in Pages CMS).
+title: Pastel Rori Medical
+description: Pastel flat-vector medical illustrations for teaching, textbooks and patient education.
+url: ""        # e.g. https://pastelrori.github.io  (filled in when the site goes live)
+baseurl: ""    # leave empty if the GitHub repository is named <username>.github.io
+lang: en
+permalink: /blog/:year/:month/:day/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+exclude:
+  - README-TH.md
+  - .pages.yml
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

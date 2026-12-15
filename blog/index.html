@@ -1,0 +1,11 @@
+---
+layout: default
+title: Blog
+---
+<section class="wrap">
+  <h1 class="page-title">Blog &amp; updates</h1>
+  <p class="lead">Behind-the-scenes notes, new collection releases and tips for using the illustrations.</p>
+  <div class="grid">
+    {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+</section>

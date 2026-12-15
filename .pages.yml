@@ -1,0 +1,52 @@
+# Pages CMS settings: this file tells https://app.pagescms.org which forms to show.
+media:
+  input: images
+  output: /images
+content:
+  - name: posts
+    label: "Blog posts"
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [ title, date ]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: "Title", type: string, required: true }
+      - { name: date, label: "Date", type: date, required: true }
+      - { name: cover, label: "Cover picture (optional)", type: image }
+      - { name: excerpt_text, label: "Short summary (shown on the cards)", type: text }
+      - { name: body, label: "Post text", type: rich-text }
+      - { name: youtube, label: "YouTube link (optional, for video posts later)", type: string, description: "Paste a video link and it shows at the top of the post, e.g. https://www.youtube.com/watch?v=..." }
+  - name: settings
+    label: "Website text & links"
+    type: file
+    path: _data/settings.yml
+    fields:
+      - { name: brand, label: "Brand name", type: string }
+      - { name: tagline, label: "Small line above the headline", type: string }
+      - { name: intro, label: "Intro paragraph", type: text }
+      - { name: gumroad_url, label: "Gumroad shop link", type: string }
+      - { name: hero_image, label: "Big picture at the top", type: image }
+      - { name: about_title, label: "About section title", type: string }
+      - { name: about, label: "About text", type: text }
+      - { name: about_image, label: "Your photo / avatar", type: image }
+      - { name: email, label: "Contact email", type: string }
+      - { name: license_note, label: "License note", type: text }
+      - { name: youtube_channel, label: "YouTube channel link", type: string }
+      - { name: instagram, label: "Instagram link", type: string }
+  - name: sets
+    label: "Illustration sets"
+    type: file
+    path: _data/sets.yml
+    list: true
+    fields:
+      - { name: vol, label: "Vol.", type: string }
+      - { name: title, label: "Set name", type: string }
+      - { name: subtitle, label: "Subtitle", type: string }
+      - { name: image_ids, label: "Image IDs", type: string }
+      - { name: price_from, label: "Price from (USD)", type: number }
+      - { name: gumroad_link, label: "Gumroad product link (empty = Coming soon)", type: string }
+      - { name: cover, label: "Cover picture", type: image }

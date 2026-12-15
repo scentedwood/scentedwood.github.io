@@ -1,0 +1,104 @@
+# One entry per set. Leave gumroad_link empty to show "Coming soon".
+- vol: "Vol. 01"
+  title: "Airway Essentials"
+  subtitle: "Anesthesia Equipment Vector Set"
+  image_ids: "PR-MED-001–015"
+  price_from: 19
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 02"
+  title: "Perioperative Patient Journey"
+  subtitle: "Hospital Care Vector Set"
+  image_ids: "PR-MED-166–180"
+  price_from: 19
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 03"
+  title: "Anesthesia Workstation & Monitoring"
+  subtitle: "Vector Set"
+  image_ids: "PR-MED-031–045"
+  price_from: 24
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 04"
+  title: "Regional Anesthesia & Vascular Access"
+  subtitle: "Equipment Set"
+  image_ids: "PR-MED-016–030"
+  price_from: 24
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 05"
+  title: "Neuraxial Anatomy"
+  subtitle: "Spinal & Epidural Illustration Set"
+  image_ids: "PR-MED-076–090"
+  price_from: 29
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 06"
+  title: "Nerve Block Sonoanatomy"
+  subtitle: "Pastel Ultrasound Diagrams"
+  image_ids: "PR-MED-091–105"
+  price_from: 35
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 07"
+  title: "Airway Anatomy & Assessment"
+  subtitle: "Illustration Set"
+  image_ids: "PR-MED-061–075"
+  price_from: 29
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 08"
+  title: "Pain Management"
+  subtitle: "Pathways, Scales & Devices Set"
+  image_ids: "PR-MED-106–120"
+  price_from: 24
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 09"
+  title: "Obstetric Anesthesia"
+  subtitle: "Illustration Set"
+  image_ids: "PR-MED-121–135"
+  price_from: 29
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 10"
+  title: "Pediatric Anesthesia"
+  subtitle: "Illustration Set"
+  image_ids: "PR-MED-136–150"
+  price_from: 29
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 11"
+  title: "Advanced & Difficult Airway Devices"
+  subtitle: "Set"
+  image_ids: "PR-MED-046–060"
+  price_from: 24
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 12"
+  title: "Cardiac & Vascular Anesthesia"
+  subtitle: "Illustration Set"
+  image_ids: "PR-MED-181–195"
+  price_from: 35
+  gumroad_link: ""
+  cover: ""
+
+- vol: "Vol. 13"
+  title: "Anesthesia Crisis Management"
+  subtitle: "Concept Diagram Set"
+  image_ids: "PR-MED-151–165"
+  price_from: 29
+  gumroad_link: ""
+  cover: ""

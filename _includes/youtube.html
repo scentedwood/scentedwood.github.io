@@ -1,0 +1,3 @@
+{%- comment -%} Turns any YouTube link (watch?v=, youtu.be/, shorts/) into an embedded player. {%- endcomment -%}
+{%- assign yt = include.url | split: "v=" | last | split: "&" | first | split: "youtu.be/" | last | split: "/shorts/" | last | split: "?" | first -%}
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ yt }}" title="{{ include.title | escape }}" loading="lazy" allowfullscreen allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
